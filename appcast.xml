@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>2026.12.4.0</version>
-  <url>https://github.com/ziego0445/energycheck-releases/releases/download/v261204/ZiegoEnergyCheck-261204.zip</url>
-  <checksum algorithm="SHA256">CC3177652352DF8106293B78A552F69EC2DD5FD474A83C3DBF46B0C80730934B</checksum>
+  <version>2026.12.4.1</version>
+  <url>https://github.com/ziego0445/energycheck-releases/releases/download/v261204-1/ZiegoEnergyCheck-261204-1.zip</url>
+  <checksum algorithm="SHA256">5DFA918E246177CE9EB6AEE7AB300D9637C261EEC313367477DD6FCC1B526FB3</checksum>
 </item>
